@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitação de Exclusão de Conta - Chef Raposim | Gerenciador de Receitas</title>
+    <style>
+        :root {
+            --primary: #D35400;
+            --primary-hover: #E67E22;
+            --bg: #0D0F14;
+            --card-bg: #1A1D24;
+            --text: #E2E8F0;
+            --text-muted: #94A3B8;
+            --border: #2D3748;
+            --danger: #E74C3C;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 32px 24px;
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            color: #FFFFFF;
+            font-size: 2rem;
+            margin-bottom: 8px;
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 12px;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 28px;
+        }
+
+        .alert-danger {
+            background-color: rgba(231, 76, 60, 0.15);
+            border-left: 4px solid var(--danger);
+            padding: 16px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 24px;
+            color: #F8D7DA;
+        }
+
+        .alert-danger strong {
+            color: #FF6B6B;
+        }
+
+        h2 {
+            color: var(--primary-hover);
+            font-size: 1.3rem;
+            margin-top: 24px;
+            margin-bottom: 12px;
+        }
+
+        p, li {
+            font-size: 0.98rem;
+            color: var(--text);
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: var(--text);
+            font-size: 0.9rem;
+        }
+
+        input[type="email"], input[type="text"], textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background-color: #0D0F14;
+            color: #FFFFFF;
+            font-size: 0.95rem;
+            box-sizing: border-box;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .btn-submit {
+            background-color: var(--primary);
+            color: #FFFFFF;
+            border: none;
+            padding: 14px 24px;
+            font-size: 1rem;
+            font-weight: 700;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.2s;
+        }
+
+        .btn-submit:hover {
+            background-color: var(--primary-hover);
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        a {
+            color: var(--primary-hover);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Solicitação de Exclusão de Conta</h1>
+        <p class="subtitle">Chef Raposim - Gerenciador de Receitas</p>
+
+        <div class="alert-danger">
+            <strong>⚠️ Atenção: A exclusão de conta é permanente e irreversível!</strong><br>
+            Ao solicitar a exclusão da sua conta, todos os seus dados armazenados (receitas salvas, personalizadas, listas de compras, itens da despensa, histórico de planejamento de refeições e dados de perfil) serão permanentemente apagados dos nossos servidores.
+        </div>
+
+        <h2>Como Excluir Sua Conta</h2>
+
+        <p>Você possui <strong>duas formas simples</strong> de solicitar a exclusão definitiva dos seus dados:</p>
+
+        <h3>Opção 1: Diretamente pelo Aplicativo (Instantâneo)</h3>
+        <ul>
+            <li>Abra o aplicativo <strong>Chef Raposim</strong> no seu dispositivo móvel.</li>
+            <li>Acesse a aba <strong>Meu Perfil</strong>.</li>
+            <li>Role até o final da página e clique em <strong>Encerrar / Excluir Minha Conta</strong>.</li>
+            <li>Confirme a exclusão no alerta exibido. Sua conta e todos os dados serão apagados imediatamente.</li>
+        </ul>
+
+        <hr style="border: 0; border-top: 1px solid var(--border); margin: 28px 0;">
+
+        <h3>Opção 2: Solicitação por Formulário Web / E-mail</h3>
+        <p>Se você já desinstalou o aplicativo ou não tem acesso ao dispositivo, preencha a solicitação abaixo ou envie um e-mail direto para <a href="mailto:contato@gerenciadorreceitas.com">contato@gerenciadorreceitas.com</a> informando o e-mail cadastrado na conta.</p>
+
+        <form action="mailto:contato@gerenciadorreceitas.com" method="post" enctype="text/plain">
+            <div class="form-group">
+                <label for="name">Seu Nome Completo:</label>
+                <input type="text" id="name" name="Nome" required placeholder="Digite seu nome">
+            </div>
+
+            <div class="form-group">
+                <label for="email">E-mail Cadastrado no Aplicativo:</label>
+                <input type="email" id="email" name="Email_Conta" required placeholder="seu-email@exemplo.com">
+            </div>
+
+            <div class="form-group">
+                <label for="reason">Motivo da solicitação (Opcional):</label>
+                <textarea id="reason" name="Motivo" rows="3" placeholder="Conte-nos o motivo pelo qual deseja excluir sua conta..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Enviar Solicitação de Exclusão de Conta</button>
+        </form>
+
+        <h2>Prazo de Processamento</h2>
+        <p>Solicitações enviadas via web/e-mail são processadas e concluídas em até <strong>48 horas úteis</strong>. Você receberá uma confirmação no seu e-mail assim que a remoção definitiva de todos os seus dados for concluída.</p>
+
+        <footer>
+            &copy; 2026 Chef Raposim - Gerenciador de Receitas. Todos os direitos reservados.
+        </footer>
+    </div>
+</body>
+</html>
